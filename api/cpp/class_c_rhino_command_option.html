@@ -22,7 +22,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">Rhino C++ API
-   &#160;<span id="projectnumber">9.1</span>
+   &#160;<span id="projectnumber">9.2</span>
    </div>
   </td>
  </tr>
@@ -98,12 +98,19 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a273e0a06893e9be153da5ef3af5a7895"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a838fb9376576c9bb6e8bc3d9cb652d7e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a838fb9376576c9bb6e8bc3d9cb652d7e">~CRhinoCommandOption</a> ()</td></tr>
 <tr class="separator:a838fb9376576c9bb6e8bc3d9cb652d7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ee2278afb856b33162dfc203c2de0cb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a6ee2278afb856b33162dfc203c2de0cb">AllowAlpha</a> () const</td></tr>
+<tr class="separator:a6ee2278afb856b33162dfc203c2de0cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a904abe638e827c94295f1ca73ca4b030"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a904abe638e827c94295f1ca73ca4b030">AllowAlphaIsSet</a> () const</td></tr>
+<tr class="memdesc:a904abe638e827c94295f1ca73ca4b030"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once SetAllowAlpha has been called.  <a href="class_c_rhino_command_option.html#a904abe638e827c94295f1ca73ca4b030">More...</a><br /></td></tr>
+<tr class="separator:a904abe638e827c94295f1ca73ca4b030"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac6a03d20fe764cc98f911bf893fe4119"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#ac6a03d20fe764cc98f911bf893fe4119">AllowEmptyString</a> () const</td></tr>
 <tr class="separator:ac6a03d20fe764cc98f911bf893fe4119"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ecaa13366d7cdff4221a5fa69598d33"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a1ecaa13366d7cdff4221a5fa69598d33">Clear</a> ()</td></tr>
 <tr class="separator:a1ecaa13366d7cdff4221a5fa69598d33"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a18a9ccdbf6649070596d913963684ed2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_c_rhino_command_option.html">CRhinoCommandOption</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a18a9ccdbf6649070596d913963684ed2">operator=</a> (const <a class="el" href="class_c_rhino_command_option.html">CRhinoCommandOption</a> &amp;)</td></tr>
 <tr class="separator:a18a9ccdbf6649070596d913963684ed2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26117a05863e3878b3ba701edf7775b6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#a26117a05863e3878b3ba701edf7775b6">SetAllowAlpha</a> (bool bAllowAlpha)</td></tr>
+<tr class="separator:a26117a05863e3878b3ba701edf7775b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa3dd6736d3bda00174c1de5a7de4b820"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_command_option.html#aa3dd6736d3bda00174c1de5a7de4b820">SetAllowEmptyString</a> (bool bAccept)</td></tr>
 <tr class="memdesc:aa3dd6736d3bda00174c1de5a7de4b820"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true an empty string is allowed when type is string_option.  <a href="class_c_rhino_command_option.html#aa3dd6736d3bda00174c1de5a7de4b820">More...</a><br /></td></tr>
 <tr class="separator:aa3dd6736d3bda00174c1de5a7de4b820"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -293,6 +300,42 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a6ee2278afb856b33162dfc203c2de0cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ee2278afb856b33162dfc203c2de0cb">&#9670;&nbsp;</a></span>AllowAlpha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CRhinoCommandOption::AllowAlpha </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a904abe638e827c94295f1ca73ca4b030"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a904abe638e827c94295f1ca73ca4b030">&#9670;&nbsp;</a></span>AllowAlphaIsSet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CRhinoCommandOption::AllowAlphaIsSet </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>True once SetAllowAlpha has been called. </p>
+
+</div>
+</div>
 <a id="ac6a03d20fe764cc98f911bf893fe4119"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac6a03d20fe764cc98f911bf893fe4119">&#9670;&nbsp;</a></span>AllowEmptyString()</h2>
 
@@ -342,6 +385,25 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a26117a05863e3878b3ba701edf7775b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26117a05863e3878b3ba701edf7775b6">&#9670;&nbsp;</a></span>SetAllowAlpha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CRhinoCommandOption::SetAllowAlpha </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAllowAlpha</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>If true a color_option value can have alpha: the color pickers show it, and the value is typed and shown as r,g,b,a, where a is opacity (255 = opaque) as in the color pickers. If false the user cannot enter alpha: the color prompt accepts r,g,b,a and drops the alpha, and its ColorPicker option shows no alpha. Without a call the option keeps the RH-80976 behaviour: the color prompt accepts r,g,b,a, with a as transparency, and its ColorPicker option shows alpha. </p>
 
 </div>
 </div>
@@ -612,7 +674,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>0x01 = option value is displayed as "Varies" 0x02 - empty string allowed in string mode </p>
+<p>0x01 = option value is displayed as "Varies" 0x02 - empty string allowed in string mode 0x04 - color option value can have alpha 0x08 - SetAllowAlpha has been called </p>
 
 </div>
 </div>
@@ -967,7 +1029,7 @@ Public Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Nov 17 2026 15:23:17 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Tue Dec 8 2026 16:27:28 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="doxygen.png" alt="doxygen"/>
 </a> 1.8.17
 </small></address>

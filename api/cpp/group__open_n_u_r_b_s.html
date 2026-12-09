@@ -22,7 +22,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">Rhino C++ API
-   &#160;<span id="projectnumber">9.1</span>
+   &#160;<span id="projectnumber">9.2</span>
    </div>
   </td>
  </tr>
@@ -2442,6 +2442,8 @@ Macros</h2></td></tr>
 <tr class="separator:ga1380721fdf0bee7c2a87c7ff38c39d6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gad5e7571964db90de027dcf60c5673647"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#gad5e7571964db90de027dcf60c5673647">ON_STATIC_ASSERT_MSG</a>(expr,  msg)&#160;&#160;&#160;typedef char on_static_assert_t[(expr) != 0]</td></tr>
 <tr class="separator:gad5e7571964db90de027dcf60c5673647"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga31e7671bf2dbb436e2fa3a3808295d88"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga31e7671bf2dbb436e2fa3a3808295d88">ON_SUBD_COMPONENT_PTR_ENUM_TYPE</a>&#160;&#160;&#160;ON__UINT_PTR</td></tr>
+<tr class="separator:ga31e7671bf2dbb436e2fa3a3808295d88"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga30210d3e44895210705b9ada25309883"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga30210d3e44895210705b9ada25309883">ON_TESTS_BUILD</a></td></tr>
 <tr class="separator:ga30210d3e44895210705b9ada25309883"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga4728caeff1aa1ec34837304b5d3cab0d"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga4728caeff1aa1ec34837304b5d3cab0d">ON_TEXT_BRACKET_FRACTION</a></td></tr>
@@ -2529,7 +2531,7 @@ Macros</h2></td></tr>
 <tr class="memitem:ga586b2913cf0137fe229a3097c2a119ff"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga586b2913cf0137fe229a3097c2a119ff">ON_UNSET_VALUE</a>&#160;&#160;&#160;-<a class="el" href="group__open_n_u_r_b_s.html#ga0ba31b5b2f16a539c9d63052c383ff0b">ON_UNSET_POSITIVE_VALUE</a></td></tr>
 <tr class="separator:ga586b2913cf0137fe229a3097c2a119ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gaf9e77ac23bafc0b7aaba6789b1789025"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#gaf9e77ac23bafc0b7aaba6789b1789025">ON_UNSET_VECTOR</a>&#160;&#160;&#160;<a class="el" href="class_o_n__3d_vector.html#aa62d84d9817922de5f60ef3b057ed0be">ON_3dVector::UnsetVector</a></td></tr>
-<tr class="memdesc:gaf9e77ac23bafc0b7aaba6789b1789025"><td class="mdescLeft">&#160;</td><td class="mdescRight">OBSOLETE - use ON_3dPoint::UnsetVector.  <a href="group__open_n_u_r_b_s.html#gaf9e77ac23bafc0b7aaba6789b1789025">More...</a><br /></td></tr>
+<tr class="memdesc:gaf9e77ac23bafc0b7aaba6789b1789025"><td class="mdescLeft">&#160;</td><td class="mdescRight">OBSOLETE - use <a class="el" href="class_o_n__3d_vector.html#aa62d84d9817922de5f60ef3b057ed0be" title="(ON_UNSET_VALUE,ON_UNSET_VALUE,ON_UNSET_VALUE)">ON_3dVector::UnsetVector</a>.  <a href="group__open_n_u_r_b_s.html#gaf9e77ac23bafc0b7aaba6789b1789025">More...</a><br /></td></tr>
 <tr class="separator:gaf9e77ac23bafc0b7aaba6789b1789025"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gab1f88237832b12cab0493a1946647b80"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#gab1f88237832b12cab0493a1946647b80">ON_UUID_DEFINED</a></td></tr>
 <tr class="memdesc:gab1f88237832b12cab0493a1946647b80"><td class="mdescLeft">&#160;</td><td class="mdescRight">ON_UUID is a 16 byte universally unique identifier.  <a href="group__open_n_u_r_b_s.html#gab1f88237832b12cab0493a1946647b80">More...</a><br /></td></tr>
@@ -3450,20 +3452,20 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:ga0a25951e3c8f7324e2747162822b819a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ON_SubDComponentLocation enum is used when an <a class="el" href="class_o_n___sub_d.html">ON_SubD</a> component is referenced and it is important to distinguish between the component's location in the SubD control net and its location in the SubD limit surface.  <a href="group__open_n_u_r_b_s.html#ga0a25951e3c8f7324e2747162822b819a">More...</a><br /></td></tr>
 <tr class="separator:ga0a25951e3c8f7324e2747162822b819a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gab93483e4713d73ec2a3cc162e99f6985"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#gab93483e4713d73ec2a3cc162e99f6985">ON_SubDComponentPtrTypesAndMasks</a> : ON__UINT_PTR { <br />
-&#160;&#160;<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985aefef6c2e2dc91830d1ed396df4000097">ON_SubDComponentPtrTypesAndMasks::UnsetType</a> = 0x0U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985a3afe12f5d2da246f7d6bf50c907775f2">ON_SubDComponentPtrTypesAndMasks::DirectionMask</a> = 0x1U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985ab1815f9da71ac369efa4d0e5e4b18b36">ON_SubDComponentPtrTypesAndMasks::VertexType</a> = 0x2U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985ac6300e264551e66da5e644247a9f6055">ON_SubDComponentPtrTypesAndMasks::EdgeType</a> = 0x4U, 
+<tr class="memitem:ga58876fbb4b0dbdf5978ea139657fbdb1"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga58876fbb4b0dbdf5978ea139657fbdb1">ON_SubDComponentPtrTypesAndMasks</a> : ON_SUBD_COMPONENT_PTR_ENUM_TYPE { <br />
+&#160;&#160;<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1aefef6c2e2dc91830d1ed396df4000097">ON_SubDComponentPtrTypesAndMasks::UnsetType</a> = 0x0U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1a3afe12f5d2da246f7d6bf50c907775f2">ON_SubDComponentPtrTypesAndMasks::DirectionMask</a> = 0x1U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1ab1815f9da71ac369efa4d0e5e4b18b36">ON_SubDComponentPtrTypesAndMasks::VertexType</a> = 0x2U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1ac6300e264551e66da5e644247a9f6055">ON_SubDComponentPtrTypesAndMasks::EdgeType</a> = 0x4U, 
 <br />
-&#160;&#160;<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985ab9fea885953d7dd57643fc4c28516d55">ON_SubDComponentPtrTypesAndMasks::FaceType</a> = 0x6U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985ab89543294e09c87ecfe3972f3690848c">ON_SubDComponentPtrTypesAndMasks::TypeMask</a> = 0x6U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985a7e33b67c89987cf0f8c09ab6612fd2bd">ON_SubDComponentPtrTypesAndMasks::FlagsMask</a> = 0x7U, 
-<a class="el" href="group__open_n_u_r_b_s.html#ggab93483e4713d73ec2a3cc162e99f6985ac72f295afb99450c14ab87438c381f9f">ON_SubDComponentPtrTypesAndMasks::PointerMask</a> = 0xFFFFFFFFFFFFFFF8U
+&#160;&#160;<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1ab9fea885953d7dd57643fc4c28516d55">ON_SubDComponentPtrTypesAndMasks::FaceType</a> = 0x6U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1ab89543294e09c87ecfe3972f3690848c">ON_SubDComponentPtrTypesAndMasks::TypeMask</a> = 0x6U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1a7e33b67c89987cf0f8c09ab6612fd2bd">ON_SubDComponentPtrTypesAndMasks::FlagsMask</a> = 0x7U, 
+<a class="el" href="group__open_n_u_r_b_s.html#gga58876fbb4b0dbdf5978ea139657fbdb1ac72f295afb99450c14ab87438c381f9f">ON_SubDComponentPtrTypesAndMasks::PointerMask</a> = 0xFFFFFFFFFFFFFFF8U
 <br />
  }</td></tr>
-<tr class="memdesc:gab93483e4713d73ec2a3cc162e99f6985"><td class="mdescLeft">&#160;</td><td class="mdescRight">ON_SubDComponentPtrTypesAndMasks contains the bit layout used by <a class="el" href="class_o_n___sub_d_component_ptr.html">ON_SubDComponentPtr</a>, <a class="el" href="class_o_n___sub_d_vertex_ptr.html">ON_SubDVertexPtr</a>, <a class="el" href="class_o_n___sub_d_edge_ptr.html">ON_SubDEdgePtr</a> and <a class="el" href="class_o_n___sub_d_face_ptr.html">ON_SubDFacePtr</a> to pack a component pointer, a direction bit and a component type into a single unsigned integer.  <a href="group__open_n_u_r_b_s.html#gab93483e4713d73ec2a3cc162e99f6985">More...</a><br /></td></tr>
-<tr class="separator:gab93483e4713d73ec2a3cc162e99f6985"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memdesc:ga58876fbb4b0dbdf5978ea139657fbdb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">ON_SubDComponentPtrTypesAndMasks contains the bit layout used by <a class="el" href="class_o_n___sub_d_component_ptr.html">ON_SubDComponentPtr</a>, <a class="el" href="class_o_n___sub_d_vertex_ptr.html">ON_SubDVertexPtr</a>, <a class="el" href="class_o_n___sub_d_edge_ptr.html">ON_SubDEdgePtr</a> and <a class="el" href="class_o_n___sub_d_face_ptr.html">ON_SubDFacePtr</a> to pack a component pointer, a direction bit and a component type into a single unsigned integer.  <a href="group__open_n_u_r_b_s.html#ga58876fbb4b0dbdf5978ea139657fbdb1">More...</a><br /></td></tr>
+<tr class="separator:ga58876fbb4b0dbdf5978ea139657fbdb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga09d9a731b3db1b876e97b6b43246c325"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__open_n_u_r_b_s.html#ga09d9a731b3db1b876e97b6b43246c325">ON_SubDEdgeTag</a> : unsigned char { <a class="el" href="group__open_n_u_r_b_s.html#gga09d9a731b3db1b876e97b6b43246c325ac9f88e098f6fe4e4e112eeb05ccb9671">ON_SubDEdgeTag::Unset</a> = 0, 
 <a class="el" href="group__open_n_u_r_b_s.html#gga09d9a731b3db1b876e97b6b43246c325ae510cdf33cd497134b47b9316314d4b4">ON_SubDEdgeTag::Smooth</a> = 1, 
 <a class="el" href="group__open_n_u_r_b_s.html#gga09d9a731b3db1b876e97b6b43246c325acf4718bda2cadba2e9d1f6b535a51e3a">ON_SubDEdgeTag::Crease</a> = 2, 
@@ -13838,6 +13840,26 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ga31e7671bf2dbb436e2fa3a3808295d88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga31e7671bf2dbb436e2fa3a3808295d88">&#9670;&nbsp;</a></span>ON_SUBD_COMPONENT_PTR_ENUM_TYPE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ON_SUBD_COMPONENT_PTR_ENUM_TYPE&#160;&#160;&#160;ON__UINT_PTR</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Copyright (c) 1993-2026 Robert McNeel &amp; Associates. All rights reserved. OpenNURBS, Rhinoceros, and Rhino3D are registered trademarks of Robert McNeel &amp; Associates.</p>
+<p>THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT EXPRESS OR IMPLIED WARRANTY. ALL IMPLIED WARRANTIES OF FITNESS FOR ANY PARTICULAR PURPOSE AND OF MERCHANTABILITY ARE HEREBY DISCLAIMED.</p>
+<p>For complete openNURBS copyright information see <a href="http://www.opennurbs.org">http://www.opennurbs.org</a>. Definition of subdivision surface <a class="el" href="class_o_n___sub_d_vertex_ptr.html">ON_SubDVertexPtr</a>, <a class="el" href="class_o_n___sub_d_edge_ptr.html">ON_SubDEdgePtr</a>, and <a class="el" href="class_o_n___sub_d_face_ptr.html">ON_SubDFacePtr</a> are unsigned ints that store a pointer to an <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>, <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a>, or <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a> along with a direction bit that is 0 or 1. The direction bit indicates whether the component is being referenced with its natural orientation (0) or the reverse of its natural orientation (1).</p>
+<p><a class="el" href="class_o_n___sub_d_component_ptr.html">ON_SubDComponentPtr</a> additionally stores a type value indicating whether the component is a vertex (2), an edge (4), or a face (6).</p>
+<p>This packing assumes that <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>, <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a> and <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a> are allocated on an 8 byte boundary (they contain doubles) and that pointers are 8 bytes wide.</p>
+<p>wasm32 exception, to support the wasm32 build of rhino3dm (rhino3dm.js): WebAssembly has 32-bit pointers but aligns doubles on 8 bytes, so the low three bits of every component address are still free and the packing works. The alignment static_asserts at the end of this file are the real guard and apply everywhere, wasm32 included. Native 32-bit builds stay unsupported (on x86, doubles are only 4 byte aligned). The underlying type of ON_SubDComponentPtrTypesAndMasks is ON__UINT_PTR everywhere except wasm32, to support the wasm32 build of rhino3dm (rhino3dm.js): PointerMask does not fit a 32-bit ON__UINT_PTR, so wasm32 uses ON__UINT64. Every use casts the values to ON__UINT_PTR, which truncates PointerMask to 0xFFFFFFF8, the correct 32-bit mask. (A macro defined outside the RH_C_SHARED_ENUM region, because methodgen copies the region into C#; it is #undef'd after the region.) </p>
+
+</div>
+</div>
 <a id="ga30210d3e44895210705b9ada25309883"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga30210d3e44895210705b9ada25309883">&#9670;&nbsp;</a></span>ON_TESTS_BUILD</h2>
 
@@ -14453,7 +14475,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>OBSOLETE - use ON_3dPoint::UnsetVector. </p>
+<p>OBSOLETE - use <a class="el" href="class_o_n__3d_vector.html#aa62d84d9817922de5f60ef3b057ed0be" title="(ON_UNSET_VALUE,ON_UNSET_VALUE,ON_UNSET_VALUE)">ON_3dVector::UnsetVector</a>. </p>
 
 </div>
 </div>
@@ -20641,8 +20663,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="gab93483e4713d73ec2a3cc162e99f6985"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab93483e4713d73ec2a3cc162e99f6985">&#9670;&nbsp;</a></span>ON_SubDComponentPtrTypesAndMasks</h2>
+<a id="ga58876fbb4b0dbdf5978ea139657fbdb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga58876fbb4b0dbdf5978ea139657fbdb1">&#9670;&nbsp;</a></span>ON_SubDComponentPtrTypesAndMasks</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -20651,7 +20673,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="group__open_n_u_r_b_s.html#gab93483e4713d73ec2a3cc162e99f6985">ON_SubDComponentPtrTypesAndMasks</a> : ON__UINT_PTR</td>
+          <td class="memname">enum <a class="el" href="group__open_n_u_r_b_s.html#ga58876fbb4b0dbdf5978ea139657fbdb1">ON_SubDComponentPtrTypesAndMasks</a> : <a class="el" href="group__open_n_u_r_b_s.html#ga31e7671bf2dbb436e2fa3a3808295d88">ON_SUBD_COMPONENT_PTR_ENUM_TYPE</a></td>
         </tr>
       </table>
   </td>
@@ -20662,27 +20684,23 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>ON_SubDComponentPtrTypesAndMasks contains the bit layout used by <a class="el" href="class_o_n___sub_d_component_ptr.html">ON_SubDComponentPtr</a>, <a class="el" href="class_o_n___sub_d_vertex_ptr.html">ON_SubDVertexPtr</a>, <a class="el" href="class_o_n___sub_d_edge_ptr.html">ON_SubDEdgePtr</a> and <a class="el" href="class_o_n___sub_d_face_ptr.html">ON_SubDFacePtr</a> to pack a component pointer, a direction bit and a component type into a single unsigned integer. </p>
-<p>Copyright (c) 1993-2026 Robert McNeel &amp; Associates. All rights reserved. OpenNURBS, Rhinoceros, and Rhino3D are registered trademarks of Robert McNeel &amp; Associates.</p>
-<p>THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT EXPRESS OR IMPLIED WARRANTY. ALL IMPLIED WARRANTIES OF FITNESS FOR ANY PARTICULAR PURPOSE AND OF MERCHANTABILITY ARE HEREBY DISCLAIMED.</p>
-<p>For complete openNURBS copyright information see <a href="http://www.opennurbs.org">http://www.opennurbs.org</a>. Definition of subdivision surface <a class="el" href="class_o_n___sub_d_vertex_ptr.html">ON_SubDVertexPtr</a>, <a class="el" href="class_o_n___sub_d_edge_ptr.html">ON_SubDEdgePtr</a>, and <a class="el" href="class_o_n___sub_d_face_ptr.html">ON_SubDFacePtr</a> are unsigned ints that store a pointer to an <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>, <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a>, or <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a> along with a direction bit that is 0 or 1. The direction bit indicates whether the component is being referenced with its natural orientation (0) or the reverse of its natural orientation (1).</p>
-<p><a class="el" href="class_o_n___sub_d_component_ptr.html">ON_SubDComponentPtr</a> additionally stores a type value indicating whether the component is a vertex (2), an edge (4), or a face (6).</p>
-<p>This packing assumes that <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>, <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a> and <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a> are allocated on an 8 byte boundary (they contain doubles) and that pointers are 8 bytes wide. NOTE: RhinoCommon mirrors this bit layout in the internal Rhino.Geometry.SubDComponent.SubDComponentPtr struct, so that the .NET SDK can decode a component pointer without a round trip. The .NET enum is generated from this one, which keeps the two from drifting apart. It is typed as ulong there, which assumes 64-bit pointers; the static_assert below enforces that.</p>
+<p>NOTE: RhinoCommon mirrors this bit layout in the internal Rhino.Geometry.SubDComponent.SubDComponentPtr struct, so that the .NET SDK can decode a component pointer without a round trip. The .NET enum is generated from this one, which keeps the two from drifting apart. It is typed as ulong there, which assumes 64-bit pointers; the static_assert above enforces that for every .NET platform.</p>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985aefef6c2e2dc91830d1ed396df4000097"></a>UnsetType&#160;</td><td class="fielddoc"><p>The component type is not set. </p>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1aefef6c2e2dc91830d1ed396df4000097"></a>UnsetType&#160;</td><td class="fielddoc"><p>The component type is not set. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985a3afe12f5d2da246f7d6bf50c907775f2"></a>DirectionMask&#160;</td><td class="fielddoc"><p>Bit storing the component direction (0 = natural, 1 = reversed). </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1a3afe12f5d2da246f7d6bf50c907775f2"></a>DirectionMask&#160;</td><td class="fielddoc"><p>Bit storing the component direction (0 = natural, 1 = reversed). </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985ab1815f9da71ac369efa4d0e5e4b18b36"></a>VertexType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1ab1815f9da71ac369efa4d0e5e4b18b36"></a>VertexType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_vertex.html">ON_SubDVertex</a>. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985ac6300e264551e66da5e644247a9f6055"></a>EdgeType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a>. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1ac6300e264551e66da5e644247a9f6055"></a>EdgeType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_edge.html">ON_SubDEdge</a>. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985ab9fea885953d7dd57643fc4c28516d55"></a>FaceType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a>. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1ab9fea885953d7dd57643fc4c28516d55"></a>FaceType&#160;</td><td class="fielddoc"><p>The component is an <a class="el" href="class_o_n___sub_d_face.html">ON_SubDFace</a>. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985ab89543294e09c87ecfe3972f3690848c"></a>TypeMask&#160;</td><td class="fielddoc"><p>Bits storing the component type. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1ab89543294e09c87ecfe3972f3690848c"></a>TypeMask&#160;</td><td class="fielddoc"><p>Bits storing the component type. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985a7e33b67c89987cf0f8c09ab6612fd2bd"></a>FlagsMask&#160;</td><td class="fielddoc"><p>Bits storing the component type and direction. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1a7e33b67c89987cf0f8c09ab6612fd2bd"></a>FlagsMask&#160;</td><td class="fielddoc"><p>Bits storing the component type and direction. </p>
 </td></tr>
-<tr><td class="fieldname"><a id="ggab93483e4713d73ec2a3cc162e99f6985ac72f295afb99450c14ab87438c381f9f"></a>PointerMask&#160;</td><td class="fielddoc"><p>Bits storing the component pointer. </p>
+<tr><td class="fieldname"><a id="gga58876fbb4b0dbdf5978ea139657fbdb1ac72f295afb99450c14ab87438c381f9f"></a>PointerMask&#160;</td><td class="fielddoc"><p>Bits storing the component pointer. </p>
 </td></tr>
 </table>
 
@@ -64999,7 +65017,7 @@ template&lt;class T &gt; </div>
 <div class="ttc" id="agroup__open_n_u_r_b_s_html_ga733d61a507e34b506e3a6a9527eb9295"><div class="ttname"><a href="group__open_n_u_r_b_s.html#ga733d61a507e34b506e3a6a9527eb9295">OPENNURBS_VERSION_MINOR</a></div><div class="ttdeci">#define OPENNURBS_VERSION_MINOR</div><div class="ttdef"><b>Definition:</b> opennurbs_version.h:70</div></div>
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Nov 17 2026 15:23:14 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Tue Dec 8 2026 16:27:25 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="doxygen.png" alt="doxygen"/>
 </a> 1.8.17
 </small></address>

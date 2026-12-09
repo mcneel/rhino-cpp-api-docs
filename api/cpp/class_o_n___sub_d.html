@@ -22,7 +22,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">Rhino C++ API
-   &#160;<span id="projectnumber">9.1</span>
+   &#160;<span id="projectnumber">9.2</span>
    </div>
   </td>
  </tr>
@@ -150,7 +150,7 @@ Public Types</h2></td></tr>
 &#160;&#160;<a class="el" href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6eab3b0d3e7139cadb1d3336c1465eb1703">SubDFriendlyKnotType::Unfriendly</a> = 127
 <br />
  }</td></tr>
-<tr class="memdesc:acf1f951df917b01dcf8e01af028c2e6e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e" title="ON_SubD::SubDFriendlyKnotType identifies the types of subd friendly NURBS knot vectors....">ON_SubD::SubDFriendlyKnotType</a> identifies the types of subd friendly NURBS knot vectors. SubD friendly NURBS curves and surfacaes are always cubic and nonrational. Any time there is a multiple knot, the 2nd derivative is zero at the corresponding parameter. SubD friendly NURBS curves are either periodic or have zero 2nd derivative at the ends.  <a href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e">More...</a><br /></td></tr>
+<tr class="memdesc:acf1f951df917b01dcf8e01af028c2e6e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e" title="ON_SubD::SubDFriendlyKnotType identifies the types of subd friendly NURBS knot vectors....">ON_SubD::SubDFriendlyKnotType</a> identifies the types of subd friendly NURBS knot vectors. SubD friendly NURBS curves and surfaces are always cubic and nonrational. Any time there is a multiple knot, the 2nd derivative is zero at the corresponding parameter. SubD friendly NURBS curves are either periodic or have zero 2nd derivative at the ends.  <a href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e">More...</a><br /></td></tr>
 <tr class="separator:acf1f951df917b01dcf8e01af028c2e6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a669d9987c2605ae8d914ca28a1b6a07e"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_o_n___sub_d.html#a669d9987c2605ae8d914ca28a1b6a07e">VertexFacetType</a> : unsigned char { <br />
 &#160;&#160;<a class="el" href="class_o_n___sub_d.html#a669d9987c2605ae8d914ca28a1b6a07eac9f88e098f6fe4e4e112eeb05ccb9671">VertexFacetType::Unset</a> = 0, 
@@ -1712,7 +1712,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e" title="ON_SubD::SubDFriendlyKnotType identifies the types of subd friendly NURBS knot vectors....">ON_SubD::SubDFriendlyKnotType</a> identifies the types of subd friendly NURBS knot vectors. SubD friendly NURBS curves and surfacaes are always cubic and nonrational. Any time there is a multiple knot, the 2nd derivative is zero at the corresponding parameter. SubD friendly NURBS curves are either periodic or have zero 2nd derivative at the ends. </p>
+<p><a class="el" href="class_o_n___sub_d.html#acf1f951df917b01dcf8e01af028c2e6e" title="ON_SubD::SubDFriendlyKnotType identifies the types of subd friendly NURBS knot vectors....">ON_SubD::SubDFriendlyKnotType</a> identifies the types of subd friendly NURBS knot vectors. SubD friendly NURBS curves and surfaces are always cubic and nonrational. Any time there is a multiple knot, the 2nd derivative is zero at the corresponding parameter. SubD friendly NURBS curves are either periodic or have zero 2nd derivative at the ends. </p>
 <p><br  />
  </p>
 <table class="fieldtable">
@@ -6262,7 +6262,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Description:</p>
-<p>Parameters: curve - [in] curve to rebuild as a SubD friendly curve. cv_count - [in] Desired number of control points. 0: automatic &gt;0: Number of control points in the SubD friendly curve. If bPeriodicClosedCurve is true, the number must be &gt;= 6, otherwise the number must be &gt;= 4. bPeriodicClosedCurve - [in] True if the SubD friendly curve should be closed and periodic. False in all other cases. destination_curve - [in] If destination_curve is not nullptr, the SubD friendly curve is created in destination_curve. Otherwise the SubD friendly curve is allocated on heap. Returns: A pointer to the SubD friendly curve. Remarks: A "natural" spline has zero 2nd derivatives (and hence zero curvature) at the start and end. A "periodic" spline has unclampled periodic knots and periodic control points. </p>
+<p>Parameters: curve - [in] curve to rebuild as a SubD curve. cv_count - [in] Desired number of control points. 0: automatic &gt;0: Number of control points in the SubD curve. If bPeriodicClosedCurve is true, the number must be &gt;= 6, otherwise the number must be &gt;= 4. bPeriodicClosedCurve - [in] True if the SubD curve should be closed and periodic. False in all other cases. destination_curve - [in] If destination_curve is not nullptr, the SubD curve is created in destination_curve. Otherwise the SubD curve is allocated on heap. Returns: A pointer to the SubD curve (SubD compatible and tagged). Remarks: A "natural" spline has zero 2nd derivatives (and hence zero curvature) at the start and end. A "periodic" spline has unclampled periodic knots and periodic control points. </p>
 
 </div>
 </div>
@@ -6676,7 +6676,7 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Description: Creates a list of SubD friendly nurbs curves that can be used to loft a SubD fit to the input surface. Parameters: surface - [in] iso_dir - [in] surface parameter direction for the loft_curves[] loft_curves - [out] A list of non-rational NURBS curves that can be lofted into a SubD friendly surface. Each curve must be either a degree 3 subd-friendly curve or a degree 1 polyline. bPeriodicClosedLoft - [out] True if a closed periodic lofted surface should be created throught loft_curves[]. In this case loft_creases.Count() = 0. loft_creases -[out] If the surface has creases, then a loft_creases.Count() = loft_curves.Count() and loft_curves[i] is a crease when loft_crease[i] is true. Otherwise loft_creases.Count() = 0. loft_parameters - [out] The curve loft_curves[i] is a SubD friendly fit to the curve surface.IsoCurve(iso_dir, loft_parameters[i]); These values are for use to build a correspondence between surface and any resulting loft. Up to an domain change, the SubD friendly loft will have its parameters completely determined by loft_creases.Count(), loft_creases[], and bPeriodicClosedLoft. Returns: true if loft_curves[] and related information was successfully calculated. </p>
+<p>Description: Creates a list of SubD curves that can be used to loft a SubD fit to the input surface. Parameters: surface - [in] iso_dir - [in] surface parameter direction for the loft_curves[] loft_curves - [out] A list of non-rational NURBS curves that can be lofted into a SubD curve. Each curve must be either a degree 3 SubD curve or a degree 1 polyline. bPeriodicClosedLoft - [out] True if a closed periodic lofted surface should be created throught loft_curves[]. In this case loft_creases.Count() = 0. loft_creases -[out] If the surface has creases, then a loft_creases.Count() = loft_curves.Count() and loft_curves[i] is a crease when loft_crease[i] is true. Otherwise loft_creases.Count() = 0. loft_parameters - [out] The curve loft_curves[i] is a SubD curve fit to the curve surface.IsoCurve(iso_dir, loft_parameters[i]); These values are for use to build a correspondence between surface and any resulting loft. Up to an domain change, the SubD curve loft will have its parameters completely determined by loft_creases.Count(), loft_creases[], and bPeriodicClosedLoft. Returns: true if loft_curves[] and related information was successfully calculated. </p>
 
 </div>
 </div>
@@ -19092,7 +19092,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Nov 17 2026 15:23:49 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Tue Dec 8 2026 16:28:00 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="doxygen.png" alt="doxygen"/>
 </a> 1.8.17
 </small></address>

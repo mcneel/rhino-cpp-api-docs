@@ -22,7 +22,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">Rhino C++ API
-   &#160;<span id="projectnumber">9.1</span>
+   &#160;<span id="projectnumber">9.2</span>
    </div>
   </td>
  </tr>
@@ -223,6 +223,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a37cb551a7dbc76a22efca8794e6c106e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26a50de2daa1624d34f3117f1eddb457"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_get.html#a26a50de2daa1624d34f3117f1eddb457">AddCommandOption</a> (<a class="el" href="class_c_rhino_command_option_name.html">CRhinoCommandOptionName</a> option_name, int number_value)</td></tr>
 <tr class="separator:a26a50de2daa1624d34f3117f1eddb457"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49a2215da0cfb8f2512a0e0cd7692496"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_get.html#a49a2215da0cfb8f2512a0e0cd7692496">AddCommandOptionColor</a> (<a class="el" href="class_c_rhino_command_option_name.html">CRhinoCommandOptionName</a> option_name, <a class="el" href="class_o_n___color.html">ON_Color</a> *color_value, const wchar_t *option_prompt, bool bAllowAlpha)</td></tr>
+<tr class="separator:a49a2215da0cfb8f2512a0e0cd7692496"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27fdd6d3a055ef0e794cd0915502d939"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_get.html#a27fdd6d3a055ef0e794cd0915502d939">AddCommandOptionColor</a> (<a class="el" href="class_c_rhino_command_option_name.html">CRhinoCommandOptionName</a> option_name, <a class="el" href="class_o_n___color.html">ON_Color</a> *color_value, const wchar_t *option_prompt=nullptr)</td></tr>
 <tr class="separator:a27fdd6d3a055ef0e794cd0915502d939"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1144e54f5fe63bb3fcd9f9e6f612382f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_c_rhino_get.html#a1144e54f5fe63bb3fcd9f9e6f612382f">AddCommandOptionInteger</a> (<a class="el" href="class_c_rhino_command_option_name.html">CRhinoCommandOptionName</a> option_name, int *integer_value, const wchar_t *option_prompt=nullptr, double lower_limit=<a class="el" href="group__open_n_u_r_b_s.html#ga586b2913cf0137fe229a3097c2a119ff">ON_UNSET_VALUE</a>, double upper_limit=<a class="el" href="group__open_n_u_r_b_s.html#ga586b2913cf0137fe229a3097c2a119ff">ON_UNSET_VALUE</a>)</td></tr>
@@ -1139,8 +1141,49 @@ Friends</h2></td></tr>
 
 </div>
 </div>
+<a id="a49a2215da0cfb8f2512a0e0cd7692496"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49a2215da0cfb8f2512a0e0cd7692496">&#9670;&nbsp;</a></span>AddCommandOptionColor() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int CRhinoGet::AddCommandOptionColor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_c_rhino_command_option_name.html">CRhinoCommandOptionName</a>&#160;</td>
+          <td class="paramname"><em>option_name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_o_n___color.html">ON_Color</a> *&#160;</td>
+          <td class="paramname"><em>color_value</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const wchar_t *&#160;</td>
+          <td class="paramname"><em>option_prompt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>bAllowAlpha</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Description: Same as the AddCommandOptionColor above, and calls <a class="el" href="class_c_rhino_command_option.html#a26117a05863e3878b3ba701edf7775b6">CRhinoCommandOption::SetAllowAlpha</a>. Parameters: bAllowAlpha - [in] if true, the color pickers show alpha and the value is typed and shown as r,g,b,a, where a is opacity (0 = transparent, 255 = opaque), the reverse of <a class="el" href="class_o_n___color.html#a2bd31a8f3be8d66471b167056c726de6" title="( 0 to 255 ) (0 = opaque, 255 = transparent)">ON_Color::Alpha</a>. If false, the user cannot enter alpha. The overload above keeps the RH-80976 behaviour, see <a class="el" href="class_c_rhino_command_option.html#a26117a05863e3878b3ba701edf7775b6">CRhinoCommandOption::SetAllowAlpha</a>. Returns: option index value (&gt;0) or 0 if option cannot be added. </p>
+
+</div>
+</div>
 <a id="a27fdd6d3a055ef0e794cd0915502d939"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27fdd6d3a055ef0e794cd0915502d939">&#9670;&nbsp;</a></span>AddCommandOptionColor()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a27fdd6d3a055ef0e794cd0915502d939">&#9670;&nbsp;</a></span>AddCommandOptionColor() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3878,7 +3921,7 @@ Friends</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Nov 17 2026 15:23:20 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Tue Dec 8 2026 16:27:31 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="doxygen.png" alt="doxygen"/>
 </a> 1.8.17
 </small></address>

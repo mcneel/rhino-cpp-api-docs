@@ -22,7 +22,7 @@
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">Rhino C++ API
-   &#160;<span id="projectnumber">9.1</span>
+   &#160;<span id="projectnumber">9.2</span>
    </div>
   </td>
  </tr>
@@ -3619,7 +3619,7 @@ within  tolerance of m_t[index].
     <tr><td class="paramname">template_curve</td><td>The curve whose degree, knots, and control point count the result matches. </td></tr>
     <tr><td class="paramname">bFlipSourceDirection</td><td>If true and this curve is open, its direction is flipped (reversed) before sampling. Set this when this curve runs opposite the template. </td></tr>
     <tr><td class="paramname">bPreserveEndTangents</td><td>If true and the result is open with at least 4 control points, the interior end control points are adjusted so the result's end tangents match this curve's. </td></tr>
-    <tr><td class="paramname">bMakeSubDFriendly</td><td>If true, the result is converted to a SubD friendly curve. </td></tr>
+    <tr><td class="paramname">bMakeSubDFriendly</td><td>If true, the result is converted to a SubD curve (SubD compatible and tagged). </td></tr>
     <tr><td class="paramname">destination_nurbs_curve</td><td>If not nullptr, the result is returned here. Otherwise the result is returned in a new <a class="el" href="class_o_n___nurbs_curve.html">ON_NurbsCurve</a> and the caller is responsible for deleting it at the appropriate time. </td></tr>
     <tr><td class="paramname">maximum_deviation</td><td>If not nullptr, a line from this curve to the rebuilt curve at the point of maximum separation is returned here (from is on this curve, to is on the rebuilt curve), or <a class="el" href="class_o_n___line.html#ae20679652aace7da3b465829b8df8ec4" title="(ON_3dPoint::NanPoint, ON_3dPoint::NanPoint)">ON_Line::NanLine</a> if it cannot be computed. </td></tr>
   </table>
@@ -4091,7 +4091,7 @@ within  tolerance of m_t[index].
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Nov 17 2026 15:23:40 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
+Generated on Tue Dec 8 2026 16:27:51 for Rhino C++ API by &#160;<a href="http://www.doxygen.org/index.html">
 <img class="footer" src="doxygen.png" alt="doxygen"/>
 </a> 1.8.17
 </small></address>
